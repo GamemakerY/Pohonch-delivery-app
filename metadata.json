@@ -1,0 +1,6 @@
+{
+  "name": "Pohonch",
+  "description": "Autonomous B2B return-freight marketplace eliminating empty return trips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
